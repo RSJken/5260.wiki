@@ -1,3 +1,3 @@
-##5260
+## 5260
 
-####1.Welcome to the 5260 wiki!
+### 1.Welcome to the 5260 wiki!
